@@ -12,12 +12,11 @@ I analyzed 690 healthcare data breaches reported to the U.S. Department of Healt
 
 ## Charts
 
-![Monthly breach reports]
+![Monthly breach reports](trendbymonth.png)
 
+![Breaches by type](breachtypes.png)
 
-![Breaches by type](types.png)
-
-![Records exposed by entity type](entity.png)
+![Records exposed by entity type](recordsbyentity.png)
 
 ## What practices should take from this
 

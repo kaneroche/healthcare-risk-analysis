@@ -1,5 +1,6 @@
 # healthcare-risk-analysis
 # Healthcare Breach Reports Are Climbing: What the Data Shows
+[Read this full one-page brief](riskanalysis.roche.1222.pdf)
 
 I analyzed 690 healthcare data breaches reported to the U.S. Department of Health and Human Services between February 2024 and November 2026. These are breaches that each exposed health records of 500+ people, pulled from the HHS Office for Civil Rights breach portal.
 
